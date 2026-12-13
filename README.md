@@ -22,7 +22,7 @@ A command-line application to record daily expenses, organise them by category a
 ## How to Run
 
 ```bash
-git clone https://github.com/<your-username>/expense-tracker.git
+git clone https://github.com/AmaanKhan29/expense-tracker.git
 cd expense-tracker
 python expense_tracker.py
 ```
